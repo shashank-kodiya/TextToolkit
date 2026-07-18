@@ -36,3 +36,24 @@
     transform: rotate(360deg);
   }
 }
+.blank {
+  color: aquamarine;
+}
+.custom-btn-fill {
+  background-position: 50% 100%;
+  background-repeat: no-repeat;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.custom-btn-fill:hover {
+  background-color: #dd46f4 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 20px 12px rgba(94, 46, 31, 0.3) !important;
+}
+
+.custom-btn-fill:active {
+  background-color: lch(56.45% 73.12 141.16) !important;
+  transform: translateY(1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2) !important;
+}
